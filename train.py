@@ -1,4 +1,8 @@
+
+python train.py
+pip install tensorflow matplotlib
 import tensorflow as tf
+
 import matplotlib.pyplot as plt
 from model import build_model
 
